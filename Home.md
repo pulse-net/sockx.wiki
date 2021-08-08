@@ -1,1 +1,4 @@
-Welcome to the sockx wiki!
+# Documentation
+
+1. Send file/message
+2. Receive file/message
